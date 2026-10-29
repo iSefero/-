@@ -9171,4 +9171,172 @@ export const lessons = [
       },
     ],
   },
+  {
+    date: "10.27.2026",
+    words: [
+      {
+        term: "anxious",
+        translation: "тривожний; схвильований; стурбований",
+        examples: [
+          <span>
+            She felt <strong>anxious</strong> before the exam.
+          </span>,
+          <span>
+            His parents were <strong>anxious</strong> about his health.
+          </span>,
+        ],
+      },
+      {
+        term: "to accept",
+        translation: "приймати; погоджуватися; визнавати",
+        examples: [
+          <span>
+            She gladly <strong>accepted</strong> the job offer.
+          </span>,
+          <span>
+            It took him time to <strong>accept</strong> the situation.
+          </span>,
+        ],
+      },
+      {
+        term: "disabled",
+        translation: "з інвалідністю; непрацездатний",
+        examples: [
+          <span>
+            The building has a lift for <strong>disabled</strong> visitors.
+          </span>,
+          <span>
+            They provide support for <strong>disabled people</strong>.
+          </span>,
+        ],
+      },
+      {
+        term: "religious",
+        translation: "релігійний; віруючий",
+        examples: [
+          <span>
+            Christmas is an important <strong>religious</strong> holiday for
+            many people.
+          </span>,
+          <span>
+            She comes from a very <strong>religious</strong> family.
+          </span>,
+        ],
+      },
+      {
+        term: "cultural",
+        translation: "культурний; пов’язаний із культурою",
+        examples: [
+          <span>
+            The city has many <strong>cultural</strong> events in summer.
+          </span>,
+          <span>
+            Visiting museums helps us understand a country's{" "}
+            <strong>cultural</strong> history.
+          </span>,
+        ],
+      },
+      {
+        term: "depressed",
+        translation: "пригнічений; у депресії",
+        examples: [
+          <span>
+            He felt <strong>depressed</strong> after losing his job.
+          </span>,
+          <span>
+            She has been <strong>depressed</strong> for several weeks and needs
+            support.
+          </span>,
+        ],
+      },
+      {
+        term: "generous",
+        translation: "щедрий; великодушний",
+        examples: [
+          <span>
+            It was very <strong>generous</strong> of you to help us.
+          </span>,
+          <span>
+            My grandparents are always <strong>generous</strong> with their
+            time.
+          </span>,
+        ],
+      },
+      {
+        term: "a hoarse voice",
+        translation: "хриплий голос, зазвичай через застуду або перенапруження",
+        examples: [
+          <span>
+            She had <strong>a hoarse voice</strong> after cheering at the
+            concert.
+          </span>,
+          <span>
+            I could barely speak because my voice was <strong>hoarse</strong>.
+          </span>,
+        ],
+      },
+      {
+        term: "a husky voice",
+        translation: "низький, трохи хриплуватий голос",
+        examples: [
+          <span>
+            He spoke in <strong>a husky voice</strong>.
+          </span>,
+          <span>
+            She has a warm, <strong>husky voice</strong>.
+          </span>,
+        ],
+      },
+      {
+        term: "to exceed",
+        translation: "перевищувати; перевершувати",
+        examples: [
+          <span>
+            The costs <strong>exceeded</strong> our expectations.
+          </span>,
+          <span>
+            Do not <strong>exceed</strong> the speed limit.
+          </span>,
+        ],
+      },
+      {
+        term: "to faint",
+        translation: "знепритомніти",
+        examples: [
+          <span>
+            She nearly <strong>fainted</strong> when she saw the blood.
+          </span>,
+          <span>
+            He <strong>fainted</strong> because he had not eaten all day.
+          </span>,
+        ],
+      },
+      {
+        term: "to come to life",
+        translation: "оживати; ставати жвавим",
+        examples: [
+          <span>
+            The city <strong>comes to life</strong> at night.
+          </span>,
+          <span>
+            Her face <strong>came to life</strong> when she heard the good news.
+          </span>,
+        ],
+      },
+      {
+        term: "the hustle and bustle of a city",
+        translation: "міська метушня; гамір і рух великого міста",
+        examples: [
+          <span>
+            They moved to the countryside to escape{" "}
+            <strong>the hustle and bustle of the city</strong>.
+          </span>,
+          <span>
+            I enjoy <strong>the hustle and bustle of a city</strong> when I
+            travel.
+          </span>,
+        ],
+      },
+    ],
+  },
 ];
