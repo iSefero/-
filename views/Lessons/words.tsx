@@ -9339,4 +9339,143 @@ export const lessons = [
       },
     ],
   },
+  {
+    date: "11.03.2026",
+    words: [
+      {
+        term: "to come up with ideas",
+        translation: "вигадувати; придумувати ідеї",
+        examples: [
+          <span>
+            We need to <strong>come up with ideas</strong> for the project.
+          </span>,
+          <span>
+            She is very good at <strong>coming up with ideas</strong>.
+          </span>,
+        ],
+      },
+      {
+        term: "on my own",
+        translation: "самостійно; сам / сама",
+        examples: [
+          <span>
+            I learned how to cook <strong>on my own</strong>.
+          </span>,
+          <span>
+            Don't worry, I can do it <strong>on my own</strong>.
+          </span>,
+        ],
+      },
+      {
+        term: "to charge a lot",
+        translation: "брати велику плату; багато коштувати",
+        examples: [
+          <span>
+            That hotel <strong>charges a lot</strong> for a small room.
+          </span>,
+          <span>
+            Some restaurants <strong>charge a lot</strong> for bottled water.
+          </span>,
+        ],
+      },
+      {
+        term: "a laundry service",
+        translation: "пральня; послуга прання",
+        examples: [
+          <span>
+            The hotel offers <strong>a laundry service</strong> for its guests.
+          </span>,
+          <span>
+            We used <strong>a laundry service</strong> while travelling.
+          </span>,
+        ],
+      },
+      {
+        term: "a luggage storage",
+        translation: "камера зберігання багажу",
+        examples: [
+          <span>
+            Is there <strong>a luggage storage</strong> at the train station?
+          </span>,
+          <span>
+            We left our bags in <strong>the luggage storage</strong> before
+            checking in.
+          </span>,
+        ],
+      },
+      {
+        term: "to take down a tent",
+        translation: "розібрати; згорнути намет",
+        examples: [
+          <span>
+            We <strong>took down the tent</strong> before breakfast.
+          </span>,
+          <span>
+            It took us ten minutes <strong>to take down the tent</strong>.
+          </span>,
+        ],
+      },
+      {
+        term: "to provide meals",
+        translation: "забезпечувати харчуванням; надавати харчування",
+        examples: [
+          <span>
+            The camp <strong>provides meals</strong> for all participants.
+          </span>,
+          <span>
+            Breakfast and dinner are <strong>provided</strong> by the hotel.
+          </span>,
+        ],
+      },
+      {
+        term: "to share a room",
+        translation: "ділити кімнату з кимось",
+        examples: [
+          <span>
+            We had to <strong>share a room</strong> during the school trip.
+          </span>,
+          <span>
+            Would you mind <strong>sharing a room</strong> with another guest?
+          </span>,
+        ],
+      },
+      {
+        term: "included in the price",
+        translation: "включено у вартість",
+        examples: [
+          <span>
+            Breakfast is <strong>included in the price</strong> of the room.
+          </span>,
+          <span>
+            Are towels <strong>included in the price</strong>?
+          </span>,
+        ],
+      },
+      {
+        term: "to provide a service",
+        translation: "надавати послугу",
+        examples: [
+          <span>
+            This company <strong>provides a delivery service</strong>.
+          </span>,
+          <span>
+            The hotel <strong>provides services</strong> for business
+            travellers.
+          </span>,
+        ],
+      },
+      {
+        term: "a reduced rate",
+        translation: "знижений тариф; ціна зі знижкою",
+        examples: [
+          <span>
+            Students can stay at <strong>a reduced rate</strong>.
+          </span>,
+          <span>
+            The museum offers <strong>a reduced rate</strong> for children.
+          </span>,
+        ],
+      },
+    ],
+  },
 ];
