@@ -9478,4 +9478,159 @@ export const lessons = [
       },
     ],
   },
+  {
+    date: "11.05.2026",
+    words: [
+      {
+        term: "on behalf of",
+        translation: "від імені; від чийогось імені",
+        examples: [
+          <span>
+            I am writing <strong>on behalf of</strong> my colleague.
+          </span>,
+          <span>
+            She accepted the award <strong>on behalf of</strong> the whole team.
+          </span>,
+        ],
+      },
+      {
+        term: "a triple room",
+        translation: "тримісний номер",
+        examples: [
+          <span>
+            We booked <strong>a triple room</strong> for three nights.
+          </span>,
+          <span>
+            Does the hotel have <strong>a triple room</strong> available?
+          </span>,
+        ],
+      },
+      {
+        term: "a supplement",
+        translation: "добавка; доповнення",
+        examples: [
+          <span>
+            She takes a vitamin D <strong>supplement</strong> every day.
+          </span>,
+          <span>
+            The guidebook is a useful <strong>supplement</strong> to the course.
+          </span>,
+        ],
+      },
+      {
+        term: "to check availability",
+        translation: "перевірити наявність; перевірити, чи є вільні місця",
+        examples: [
+          <span>
+            I will <strong>check availability</strong> and get back to you.
+          </span>,
+          <span>
+            Please <strong>check the availability</strong> of rooms for next
+            weekend.
+          </span>,
+        ],
+      },
+      {
+        term: "the previous week",
+        translation: "попередній тиждень; минулий тиждень",
+        examples: [
+          <span>
+            We received more bookings than in <strong>the previous week</strong>
+            .
+          </span>,
+          <span>
+            I had spoken to them <strong>the previous week</strong>.
+          </span>,
+        ],
+      },
+      {
+        term: "currently",
+        translation: "зараз; наразі",
+        examples: [
+          <span>
+            We are <strong>currently</strong> looking for a new hotel.
+          </span>,
+          <span>
+            The room is <strong>currently</strong> unavailable.
+          </span>,
+        ],
+      },
+      {
+        term: "whatever suits them",
+        translation: "усе, що їм підходить; як їм зручно",
+        examples: [
+          <span>
+            They can choose <strong>whatever suits them</strong> best.
+          </span>,
+          <span>
+            We can arrange the meeting at{" "}
+            <strong>whatever time suits them</strong>.
+          </span>,
+        ],
+      },
+      {
+        term: "to make a payment",
+        translation: "здійснити оплату; зробити платіж",
+        examples: [
+          <span>
+            You can <strong>make a payment</strong> by card or bank transfer.
+          </span>,
+          <span>
+            Please <strong>make the payment</strong> before the deadline.
+          </span>,
+        ],
+      },
+      {
+        term: "a full payment",
+        translation: "повна оплата",
+        examples: [
+          <span>
+            We require <strong>full payment</strong> before confirming the
+            booking.
+          </span>,
+          <span>
+            The hotel received <strong>full payment</strong> for the room.
+          </span>,
+        ],
+      },
+      {
+        term: "on arrival",
+        translation: "після прибуття; при заселенні",
+        examples: [
+          <span>
+            You can pay <strong>on arrival</strong>.
+          </span>,
+          <span>
+            Please collect your key <strong>on arrival</strong> at reception.
+          </span>,
+        ],
+      },
+      {
+        term: "to make full payment in advance",
+        translation: "здійснити повну оплату наперед",
+        examples: [
+          <span>
+            Guests must <strong>make full payment in advance</strong>.
+          </span>,
+          <span>
+            You need to <strong>make full payment in advance</strong> to secure
+            the reservation.
+          </span>,
+        ],
+      },
+      {
+        term: "to reject a credit card",
+        translation: "відхилити оплату кредитною карткою",
+        examples: [
+          <span>
+            The machine <strong>rejected my credit card</strong>.
+          </span>,
+          <span>
+            The hotel may <strong>reject a credit card</strong> if it has
+            expired.
+          </span>,
+        ],
+      },
+    ],
+  },
 ];
