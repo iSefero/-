@@ -70,7 +70,7 @@ function LessonCard({
 
   return (
     <div className="relative w-full">
-      <Card key={lesson.date} className="w-full gap-8">
+      <Card key={lesson.date} className="w-full gap-8 h-full">
         <PracticeDialog
           open={practiceOpen}
           onOpenChange={setPracticeOpen}
