@@ -9633,4 +9633,121 @@ export const lessons = [
       },
     ],
   },
+  {
+    date: "11.19.2026",
+    words: [
+      {
+        term: "to ban",
+        translation: "забороняти",
+        examples: [
+          <span>
+            The government <strong>banned</strong> smoking in public places.
+          </span>,
+          <span>
+            They want <strong>to ban</strong> single-use plastic bags.
+          </span>,
+        ],
+      },
+      {
+        term: "to launch",
+        translation: "запускати; розпочинати",
+        examples: [
+          <span>
+            The company will <strong>launch</strong> a new recycling campaign.
+          </span>,
+          <span>
+            They <strong>launched</strong> a project to protect forests.
+          </span>,
+        ],
+      },
+      {
+        term: "to conduct",
+        translation: "проводити",
+        examples: [
+          <span>
+            Scientists are <strong>conducting</strong> research on climate
+            change.
+          </span>,
+          <span>
+            The police will <strong>conduct</strong> an investigation.
+          </span>,
+        ],
+      },
+      {
+        term: "to fund",
+        translation: "фінансувати",
+        examples: [
+          <span>
+            The charity helps <strong>fund</strong> medical research.
+          </span>,
+          <span>
+            The project was <strong>funded</strong> by the government.
+          </span>,
+        ],
+      },
+      {
+        term: "to investigate",
+        translation: "розслідувати; досліджувати",
+        examples: [
+          <span>
+            Scientists are <strong>investigating</strong> the cause of the
+            disease.
+          </span>,
+          <span>
+            The police are <strong>investigating</strong> the accident.
+          </span>,
+        ],
+      },
+      {
+        term: "power plants",
+        translation: "електростанції",
+        examples: [
+          <span>
+            Coal-fired <strong>power plants</strong> produce a lot of pollution.
+          </span>,
+          <span>
+            The country is building more solar <strong>power plants</strong>.
+          </span>,
+        ],
+      },
+      {
+        term: "diseases",
+        translation: "хвороби; захворювання",
+        examples: [
+          <span>
+            Vaccines can prevent many serious <strong>diseases</strong>.
+          </span>,
+          <span>
+            Scientists study infectious <strong>diseases</strong>.
+          </span>,
+        ],
+      },
+      {
+        term: "to become extinct",
+        translation: "вимерти; зникнути як вид",
+        examples: [
+          <span>
+            Many animals may <strong>become extinct</strong> because of habitat
+            loss.
+          </span>,
+          <span>
+            Dinosaurs <strong>became extinct</strong> millions of years ago.
+          </span>,
+        ],
+      },
+      {
+        term: "to find a cure for",
+        translation: "знайти ліки від; знайти спосіб вилікувати",
+        examples: [
+          <span>
+            Researchers hope <strong>to find a cure for</strong> cancer.
+          </span>,
+          <span>
+            Scientists are working <strong>to find a cure for</strong> rare
+            diseases.
+          </span>,
+        ],
+      },
+    ],
+  },
 ];
