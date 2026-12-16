@@ -9750,4 +9750,117 @@ export const lessons = [
       },
     ],
   },
+  {
+    date: "12.15.2026",
+    words: [
+      {
+        term: "actually",
+        translation: "насправді; власне кажучи",
+        examples: [
+          <span>
+            I thought he was busy, but he was <strong>actually</strong> at home.
+          </span>,
+          <span>
+            <strong>Actually</strong>, I don't really like coffee.
+          </span>,
+        ],
+      },
+      {
+        term: "basically",
+        translation: "в основному; по суті",
+        examples: [
+          <span>
+            <strong>Basically</strong>, we need more time to finish the project.
+          </span>,
+          <span>
+            The job is <strong>basically</strong> about helping customers.
+          </span>,
+        ],
+      },
+      {
+        term: "especially",
+        translation: "особливо",
+        examples: [
+          <span>
+            I love fruit, <strong>especially</strong> strawberries.
+          </span>,
+          <span>
+            This road is dangerous, <strong>especially</strong> at night.
+          </span>,
+        ],
+      },
+      {
+        term: "literally",
+        translation: "буквально; справді (для підсилення, розмовне)",
+        examples: [
+          <span>
+            I <strong>literally</strong> ran all the way to the station.
+          </span>,
+          <span>
+            There were <strong>literally</strong> hundreds of people there.
+          </span>,
+        ],
+      },
+      {
+        term: "really",
+        translation: "дійсно; дуже; справді",
+        examples: [
+          <span>
+            I <strong>really</strong> enjoyed the film.
+          </span>,
+          <span>
+            It's <strong>really</strong> cold outside today.
+          </span>,
+        ],
+      },
+      {
+        term: "just",
+        translation: "просто; щойно; лише",
+        examples: [
+          <span>
+            I <strong>just</strong> wanted to ask you a question.
+          </span>,
+          <span>
+            She has <strong>just</strong> arrived home.
+          </span>,
+        ],
+      },
+      {
+        term: "probably",
+        translation: "мабуть; імовірно",
+        examples: [
+          <span>
+            It will <strong>probably</strong> rain tomorrow.
+          </span>,
+          <span>
+            He is <strong>probably</strong> still at work.
+          </span>,
+        ],
+      },
+      {
+        term: "definitely",
+        translation: "безперечно; точно; однозначно",
+        examples: [
+          <span>
+            I will <strong>definitely</strong> call you tomorrow.
+          </span>,
+          <span>
+            This is <strong>definitely</strong> the best option.
+          </span>,
+        ],
+      },
+      {
+        term: "obviously",
+        translation: "очевидно; звісно",
+        examples: [
+          <span>
+            <strong>Obviously</strong>, she was upset by the news.
+          </span>,
+          <span>
+            He is <strong>obviously</strong> very tired.
+          </span>,
+        ],
+      },
+    ],
+  },
 ];
